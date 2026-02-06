@@ -1,0 +1,223 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Sales Dashboard Design System - Professional Fintech Theme */
+
+@layer base {
+  :root {
+    /* Core backgrounds */
+    --background: 220 20% 97%;
+    --foreground: 224 71% 4%;
+    
+    /* Cards & surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 224 71% 4%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 224 71% 4%;
+    
+    /* Primary - Deep Indigo */
+    --primary: 234 89% 54%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Secondary - Soft slate */
+    --secondary: 220 14% 96%;
+    --secondary-foreground: 224 71% 4%;
+    
+    /* Muted */
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 9% 46%;
+    
+    /* Accent - Violet */
+    --accent: 262 83% 58%;
+    --accent-foreground: 0 0% 100%;
+    
+    /* Semantic colors */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Chart-specific colors */
+    --chart-success: 160 84% 39%;
+    --chart-warning: 38 92% 50%;
+    --chart-danger: 0 84% 60%;
+    --chart-2022: 234 89% 54%;
+    --chart-2023: 262 83% 58%;
+    --chart-2024: 160 84% 39%;
+    --chart-2025: 38 92% 50%;
+    
+    /* Borders & inputs */
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 234 89% 54%;
+    
+    --radius: 0.75rem;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(234 89% 54%), hsl(262 83% 58%));
+    --gradient-success: linear-gradient(135deg, hsl(160 84% 39%), hsl(160 84% 50%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(220 20% 98%));
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(224 71% 4% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(224 71% 4% / 0.08), 0 2px 4px -2px hsl(224 71% 4% / 0.04);
+    --shadow-lg: 0 10px 15px -3px hsl(224 71% 4% / 0.08), 0 4px 6px -4px hsl(224 71% 4% / 0.04);
+    --shadow-glow: 0 0 20px hsl(234 89% 54% / 0.15);
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 234 89% 54%;
+  }
+
+  .dark {
+    /* Core backgrounds - Deep navy */
+    --background: 224 71% 4%;
+    --foreground: 210 20% 98%;
+    
+    /* Cards & surfaces */
+    --card: 224 50% 8%;
+    --card-foreground: 210 20% 98%;
+    
+    --popover: 224 50% 8%;
+    --popover-foreground: 210 20% 98%;
+    
+    /* Primary - Lighter indigo for dark mode */
+    --primary: 234 89% 64%;
+    --primary-foreground: 224 71% 4%;
+    
+    /* Secondary */
+    --secondary: 224 40% 14%;
+    --secondary-foreground: 210 20% 98%;
+    
+    /* Muted */
+    --muted: 224 40% 14%;
+    --muted-foreground: 220 9% 60%;
+    
+    /* Accent */
+    --accent: 262 83% 68%;
+    --accent-foreground: 224 71% 4%;
+    
+    /* Semantic */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Chart colors - brighter for dark mode */
+    --chart-success: 160 84% 49%;
+    --chart-warning: 38 92% 60%;
+    --chart-danger: 0 72% 61%;
+    --chart-2022: 234 89% 64%;
+    --chart-2023: 262 83% 68%;
+    --chart-2024: 160 84% 49%;
+    --chart-2025: 38 92% 60%;
+    
+    /* Borders & inputs */
+    --border: 224 30% 18%;
+    --input: 224 30% 18%;
+    --ring: 234 89% 64%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(234 89% 64%), hsl(262 83% 68%));
+    --gradient-success: linear-gradient(135deg, hsl(160 84% 49%), hsl(160 84% 60%));
+    --gradient-card: linear-gradient(180deg, hsl(224 50% 10%), hsl(224 50% 8%));
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.3);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.4), 0 2px 4px -2px hsl(0 0% 0% / 0.2);
+    --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.4), 0 4px 6px -4px hsl(0 0% 0% / 0.2);
+    --shadow-glow: 0 0 25px hsl(234 89% 64% / 0.2);
+
+    /* Sidebar */
+    --sidebar-background: 224 50% 6%;
+    --sidebar-foreground: 210 20% 90%;
+    --sidebar-primary: 234 89% 64%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 224 40% 12%;
+    --sidebar-accent-foreground: 210 20% 98%;
+    --sidebar-border: 224 30% 16%;
+    --sidebar-ring: 234 89% 64%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  /* Glass effect card */
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-sm border border-border/50 rounded-xl;
+    box-shadow: var(--shadow-md);
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Stat card with hover glow */
+  .stat-card {
+    @apply glass-card p-6 transition-all duration-300;
+  }
+
+  .stat-card:hover {
+    box-shadow: var(--shadow-glow);
+    transform: translateY(-2px);
+  }
+
+  /* Chart container */
+  .chart-container {
+    @apply glass-card p-6 overflow-hidden;
+  }
+
+  /* Animated gradient border */
+  .gradient-border {
+    position: relative;
+  }
+
+  .gradient-border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    border-radius: inherit;
+    background: var(--gradient-primary);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .gradient-border:hover::before {
+    opacity: 1;
+  }
+}
+
+@layer utilities {
+  /* Smooth transitions */
+  .transition-smooth {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  /* Focus ring */
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 focus:ring-offset-background;
+  }
+}
